@@ -1,0 +1,17 @@
+{
+  "github_repo": "illytr22/find_memes",
+  "per_category_limit": 3,
+  "fetch_per_source": 8,
+  "min_upvotes": 20,
+  "filter_nsfw": true,
+  "filter_spoiler": true,
+  "issue_title_prefix": "每日梗图速递",
+  "issue_labels": ["meme", "auto"],
+  "categories": {
+    "中文": ["China_irl", "ChineseMemes", "Asia_irl"],
+    "国际热门": ["memes", "dankmemes", "me_irl"],
+    "技术与程序员": ["ProgrammerHumor", "programmingmemes", "sciencememes"],
+    "社会": ["facepalm", "clevercomebacks"],
+    "政治与历史": ["PoliticalHumor", "historymemes"]
+  }
+}
